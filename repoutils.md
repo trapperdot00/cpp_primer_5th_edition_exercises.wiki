@@ -1,0 +1,1 @@
+Use chapterReadmeGenerator to generate a README.md file for new files
